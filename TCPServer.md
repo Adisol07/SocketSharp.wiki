@@ -8,6 +8,6 @@ For version: 1.0.1
 * Stop() -> Stops server and stops listening
 * async Send(client, data) -> Sends data to specified client
 ### Events:
-* OnClientConnected -> Activates when client connects
-* OnClientDisconnected -> Activates when client disconnects
-* OnDataReceived -> Activates when data has been received from some client
+* OnClientConnected -> Activates when client connects. Provides: Client
+* OnClientDisconnected -> Activates when client disconnects. Provides: Client
+* OnDataReceived -> Activates when data has been received from some client. Provides: Client and Data
